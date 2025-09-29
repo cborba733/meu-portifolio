@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Portfólio de Caio Borba - Desenvolvedor em Formação">
+    <meta name="author" content="Caio Borba">
+    <title>Caio Borba - Portfólio</title>
+
+    <link rel="canonical" href="https://getbootstrap.com/docs/4.0/examples/album/">
+
+    <!-- Bootstrap core CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <style>
+      :root {
+        --primary-color: #64ffda;
+        --primary-dark: #4db6ac;
+        --secondary-color: #0a192f;
+        --accent-color: #112240;
+        --text-light: #8892b0;
+        --text-dark: #ccd6f6;
+        --success-color: #00e676;
+        --warning-color: #ffab40;
+      }
+
+      body {
+        background-color: #f8fffe;
+      }
+
+      .jumbotron {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+        margin-bottom: 0;
+        background: linear-gradient(135deg, var(--secondary-color) 0%, var(--accent-color) 100%);
+        color: var(--text-dark);
+      }
+      
+      .jumbotron .lead {
+        color: var(--text-light);
+      }
+
+      @media (min-width: 768px) {
+        .jumbotron {
+          padding-top: 6rem;
+          padding-bottom: 6rem;
+        }
+      }
+
+      .jumbotron p:last-child {
+        margin-bottom: 0;
+      }
+
+      .jumbotron-heading {
+        font-weight: 300;
+        color: var(--text-dark);
+      }
+
+      .jumbotron .container {
+        max-width: 40rem;
+      }
+
+      .navbar-dark {
+        background-color: var(--secondary-color) !important;
+      }
+
+      .bg-dark {
+        background-color: var(--secondary-color) !important;
+      }
+
+      .btn-primary {
+        background-color: var(--primary-color);
+        border-color: var(--primary-color);
+        color: var(--secondary-color);
+        font-weight: 600;
+      }
+
+      .btn-primary:hover {
+        background-color: var(--primary-dark);
+        border-color: var(--primary-dark);
+        color: var(--secondary-color);
+      }
+
+      .btn-secondary {
+        background-color: transparent;
+        border-color: var(--primary-color);
+        color: var(--primary-color);
+        font-weight: 600;
+      }
+
+      .btn-secondary:hover {
+        background-color: var(--primary-color);
+        border-color: var(--primary-color);
+        color: var(--secondary-color);
+      }
+
+      .album {
+        background-color: #f0fffe !important;
+      }
+
+      footer {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+        background-color: var(--secondary-color);
+        color: var(--text-light);
+      }
+
+      footer p {
+        margin-bottom: .25rem;
+      }
+
+      footer a {
+        color: var(--primary-color);
+      }
+
+      footer a:hover {
+        color: var(--text-dark);
+      }
+
+      .box-shadow { 
+        box-shadow: 0 .25rem .75rem rgba(10, 25, 47, .1);
+      }
+
+      .card {
+        border: 1px solid rgba(100, 255, 218, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 .5rem 1rem rgba(100, 255, 218, 0.15);
+      }
+
+      .card-title {
+        color: var(--secondary-color);
+        font-weight: 600;
+      }
+
+      .tech-badge {
+        display: inline-block;
+        padding: 0.25rem 0.5rem;
+        margin: 0.125rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        line-height: 1;
+        text-align: center;
+        white-space: nowrap;
+        vertical-align: baseline;
+        border-radius: 0.25rem;
+        background-color: var(--primary-color);
+        color: var(--secondary-color);
+      }
+
+      .btn-outline-secondary {
+        color: var(--secondary-color);
+        border-color: var(--secondary-color);
+      }
+
+      .btn-outline-secondary:hover {
+        background-color: var(--secondary-color);
+        border-color: var(--secondary-color);
+        color: white;
+      }
+
+      h2, h5 {
+        color: var(--secondary-color);
+      }
+
+      .text-muted {
+        color: var(--text-light) !important;
+      }
+
+      /* Links no header */
+      #navbarHeader a {
+        color: var(--primary-color) !important;
+      }
+
+      #navbarHeader a:hover {
+        color: var(--text-dark) !important;
+      }
+
+      /* Smooth scroll */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <header>
+      <div class="collapse bg-dark" id="navbarHeader">
+        <div class="container">
+          <div class="row">
+            <div class="col-sm-8 col-md-7 py-4">
+              <h4 class="text-white">Sobre</h4>
+              <p class="text-muted">Técnico em Mecânica Industrial e estudante de Análise e Desenvolvimento de Sistemas (4º período). Aos 19 anos, busco oportunidades para aplicar conhecimentos em tecnologia e automação.</p>
+            </div>
+            <div class="col-sm-4 offset-md-1 py-4">
+              <h4 class="text-white">Contato</h4>
+              <ul class="list-unstyled">
+                <li><a href="https://github.com/caioborba" class="text-white">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/caio-borba" class="text-white">LinkedIn</a></li>
+                <li><a href="mailto:cborba219@gmail.com" class="text-white">Email</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="navbar navbar-dark bg-dark box-shadow">
+        <div class="container d-flex justify-content-between">
+          <a href="#" class="navbar-brand d-flex align-items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+            <strong>Caio Borba</strong>
+          </a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main role="main">
+
+      <section class="jumbotron text-center">
+        <div class="container">
+          <h1 class="jumbotron-heading">Caio Borba da Silva Souza</h1>
+          <p class="lead text-muted">Desenvolvedor em Formação | Técnico em Mecânica Industrial</p>
+          <p class="lead text-muted">Estudante de Análise e Desenvolvimento de Sistemas na Faesa, apaixonado por tecnologia e automação. Combinando conhecimentos técnicos com habilidades em programação para criar soluções inovadoras.</p>
+          <p>
+            <a href="#projetos" class="btn btn-primary my-2">Ver Projetos</a>
+            <a href="mailto:cborba219@gmail.com" class="btn btn-secondary my-2">Entre em Contato</a>
+          </p>
+        </div>
+      </section>
+
+      <div class="album py-5 bg-light">
+        <div class="container">
+          
+          <!-- Seção Sobre Mim -->
+          <div class="row mb-5">
+            <div class="col-md-12">
+              <h2 class="mb-4">Sobre Mim</h2>
+              <div class="row">
+                <div class="col-md-8">
+                  <p>Aos 19 anos, sou um profissional em formação que une experiência técnica em mecânica industrial com conhecimentos emergentes em desenvolvimento de sistemas. Formado como Técnico em Mecânica Industrial pelo SENAI e atualmente cursando o 4º período de Análise e Desenvolvimento de Sistemas na Faesa.</p>
+                  <p>Minha jornada combina a precisão e metodologia da engenharia com a criatividade e lógica da programação. Busco oportunidades para aplicar essa combinação única de habilidades em projetos de automação e desenvolvimento de software.</p>
+                </div>
+                <div class="col-md-4">
+                  <h5>Tecnologias & Habilidades</h5>
+                  <div class="mb-3">
+                    <span class="tech-badge">Python</span>
+                    <span class="tech-badge">Java</span>
+                    <span class="tech-badge">HTML/CSS</span>
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">Microsoft Excel</span>
+                    <span class="tech-badge">Office 365</span>
+                  </div>
+                  <h5>Certificações</h5>
+                  <ul class="list-unstyled">
+                    <li>• LGPD - SENAI (2023)</li>
+                    <li>• Metrologia - SENAI (2022)</li>
+                    <li>• Excel 2016 - F. Bradesco</li>
+                    <li>• Office 365 - F. Bradesco</li>
+                    <li>• Comunicação Empresarial</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Seção Projetos -->
+          <h2 id="projetos" class="mb-4">Projetos Acadêmicos & Pessoais</h2>
+          <div class="row">
+            
+            <!-- Projeto 1: Site Consumo Consciente -->
+            <div class="col-md-6">
+              <div class="card mb-4 box-shadow">
+                <img class="card-img-top" src="imagens/Logo.jpg" alt="Site Consumo Consciente">
+                <div class="card-body">
+                  <h5 class="card-title">Site Consumo Consciente</h5>
+                  <p class="card-text">Projeto acadêmico sobre sustentabilidade e economia consciente. Site multi-páginas com informações sobre problemas ambientais, soluções sustentáveis, ações práticas e estatísticas do consumo mundial.</p>
+                  <div class="mb-2">
+                    <span class="tech-badge">HTML</span>
+                    <span class="tech-badge">CSS</span>
+                    <span class="tech-badge">Responsive</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-secondary">Ver Site</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">GitHub</button>
+                    </div>
+                    <small class="text-muted">2024</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Projeto 2: Calculadora -->
+            <div class="col-md-6">
+              <div class="card mb-4 box-shadow">
+                <img class="card-img-top" src="https://via.placeholder.com/400x225/007bff/ffffff?text=Calculadora+Digital" alt="Calculadora Digital">
+                <div class="card-body">
+                  <h5 class="card-title">Calculadora Digital</h5>
+                  <p class="card-text">Calculadora funcional desenvolvida em JavaScript com interface moderna e intuitiva. Inclui operações matemáticas básicas, histórico de cálculos e design responsivo.</p>
+                  <div class="mb-2">
+                    <span class="tech-badge">HTML</span>
+                    <span class="tech-badge">CSS</span>
+                    <span class="tech-badge">JavaScript</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-secondary">Ver Demo</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">GitHub</button>
+                    </div>
+                    <small class="text-muted">Em desenvolvimento</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Projeto 3: Lista de Tarefas -->
+            <div class="col-md-6">
+              <div class="card mb-4 box-shadow">
+                <img class="card-img-top" src="https://via.placeholder.com/400x225/17a2b8/ffffff?text=Lista+de+Tarefas" alt="Lista de Tarefas">
+                <div class="card-body">
+                  <h5 class="card-title">Lista de Tarefas</h5>
+                  <p class="card-text">Aplicação web para gerenciamento de tarefas diárias. Funcionalidades incluem adicionar, editar, marcar como concluída e remover tarefas, com interface clean e intuitiva.</p>
+                  <div class="mb-2">
+                    <span class="tech-badge">HTML</span>
+                    <span class="tech-badge">CSS</span>
+                    <span class="tech-badge">JavaScript</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-secondary">Ver Demo</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">GitHub</button>
+                    </div>
+                    <small class="text-muted">Em desenvolvimento</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Projeto 4: Gerador de Senhas -->
+            <div class="col-md-6">
+              <div class="card mb-4 box-shadow">
+                <img class="card-img-top" src="https://via.placeholder.com/400x225/dc3545/ffffff?text=Gerador+de+Senhas" alt="Gerador de Senhas">
+                <div class="card-body">
+                  <h5 class="card-title">Gerador de Senhas Seguras</h5>
+                  <p class="card-text">Ferramenta para gerar senhas aleatórias e seguras. Permite customizar tamanho, incluir números, símbolos, letras maiúsculas e minúsculas. Ideal para segurança digital.</p>
+                  <div class="mb-2">
+                    <span class="tech-badge">HTML</span>
+                    <span class="tech-badge">CSS</span>
+                    <span class="tech-badge">JavaScript</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-secondary">Ver Demo</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">GitHub</button>
+                    </div>
+                    <small class="text-muted">Em desenvolvimento</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Seção Formação -->
+          <div class="row mt-5">
+            <div class="col-md-12">
+              <h2 class="mb-4">Formação & Experiência</h2>
+              <div class="row">
+                <div class="col-md-6">
+                  <h5>Formação Acadêmica</h5>
+                  <div class="mb-3">
+                    <strong>Análise e Desenvolvimento de Sistemas</strong><br>
+                    <em>Faculdade Faesa - 4º Período (2024 - cursando)</em><br>
+                    <small class="text-muted">Foco em desenvolvimento de software, programação orientada a objetos, banco de dados e engenharia de software.</small>
+                  </div>
+                  <div class="mb-3">
+                    <strong>Técnico em Mecânica Industrial</strong><br>
+                    <em>SENAI Vitória - Concluído em 2023</em><br>
+                    <small class="text-muted">Formação técnica em processos industriais, metrologia, manutenção de equipamentos e controle de qualidade.</small>
+                  </div>
+                  <div class="mb-3">
+                    <strong>Ensino Médio</strong><br>
+                    <em>SESI Porto de Santana - Concluído em 2023</em>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <h5>Idiomas</h5>
+                  <ul>
+                    <li>Português (Nativo)</li>
+                    <li>Espanhol (Básico)</li>
+                  </ul>
+                  
+                  <h5 class="mt-4">Localização</h5>
+                  <p>Nova Brasília - Cariacica, ES<br>
+                  <small class="text-muted">(27) 99890-2215</small></p>
+                  
+                  <h5 class="mt-4">Objetivo Profissional</h5>
+                  <p><small>Busco uma oportunidade para aplicar meus conhecimentos em mecânica industrial e tecnologia da informação, unindo experiência prática à área de desenvolvimento e automação.</small></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+
+    <footer class="text-muted">
+      <div class="container">
+        <p class="float-right">
+          <a href="#">Voltar ao topo</a>
+        </p>
+        <p>&copy; 2024 Caio Borba da Silva Souza. Portfólio desenvolvido com Bootstrap Album Template.</p>
+        <p>Conecte-se comigo: 
+          <a href="https://github.com/caioborba">GitHub</a> • 
+          <a href="https://www.linkedin.com/in/caio-borba">LinkedIn</a> • 
+          <a href="mailto:cborba219@gmail.com">Email</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/js/bootstrap.min.js"></script>
+  </body>
+</html>
